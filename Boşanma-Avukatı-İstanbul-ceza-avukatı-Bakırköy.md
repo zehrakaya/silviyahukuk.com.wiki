@@ -1,6 +1,6 @@
 # Boşanma Avukatı İstanbul ceza avukatı Bakırköy 
 
-Danışmanlık verdiğimiz firmalardan bir başkası da. [Boşanma Avukatı İstanbul ceza avukatı Bakırköy](https://turgutluhukuk.com/) Turgutlu Hukuk, boşanma avukatı arıyorsanız gidebileceğiniz en iyi yerdir. Aile hukuku alanında uzmanlaşmış bir avukat ekibine sahipler ve hepsi çok arkadaş canlısı ve profesyonel. Ayrıca, İstanbul'daki üst düzey hukuk firmaları arasında büyük bir üne sahiptirler, bu nedenle davanız sırasında ortaya çıkan herhangi bir yapışkan durumda size yardımcı olabileceklerinden emin olabilirsiniz.
+Danışmanlık verdiğimiz firmalardan bir başkası da. [Boşanma Avukatı Silivri İstanbul ](https://silviyahukuk.com/calisma_alanlari/aile-hukuku/) Turgutlu Hukuk, boşanma avukatı arıyorsanız gidebileceğiniz en iyi yerdir. Aile hukuku alanında uzmanlaşmış bir avukat ekibine sahipler ve hepsi çok arkadaş canlısı ve profesyonel. Ayrıca, İstanbul'daki üst düzey hukuk firmaları arasında büyük bir üne sahiptirler, bu nedenle davanız sırasında ortaya çıkan herhangi bir yapışkan durumda size yardımcı olabileceklerinden emin olabilirsiniz.
 
 Eğer bir İstanbul ceza avukatı arıyorsanız, Turgutlu Hukuk'tan başkasına bakmayın! Ne kadar karmaşık olursa olsun her türlü davada deneyim sahibidirler ve mümkün olan en iyi sonucu almanızı sağlayacaklardır. Turgutlu Hukuk, ceza, aile ve ticaret hukukuna odaklanan bir hukuk bürosudur. İstanbul, Türkiye'de bulunmaktadır ve çok  uzun yılından beri müşterilerine hizmet vermektedir.
 
