@@ -9,4 +9,4 @@ Turgutlu Hukuk, İstanbul, Türkiye'de faaliyet gösteren bir hukuk bürosudur. 
 
 Turgutlu Hukuk, İstanbul'da ve Türkiye genelinde bireylere ve işletmelere hukuki hizmetler sunmaktadır. Amaçları, uygun fiyatlarla kaliteli hizmet sunmaktır.
 
-Arabuluculuk hizmetleri ve avukatlık hizmetleri de dahil olmak üzere çok çeşitli yasal hizmetler sunmaktadırlar. Şirket ayrıca sözleşmeler veya ortaklıklar gibi ticari konularda da hukuki danışmanlık hizmeti sunmaktadır. Bu konularla ilgili diğer sorunların yanı sıra iş veya kişisel yaşamınızla ilgili olabilecek diğer sorunlarınızda da yardımcı olabilirler. [Reddit Sayfam](https://www.reddit.com/user/zehrakaya/)
+Arabuluculuk hizmetleri ve avukatlık hizmetleri de dahil olmak üzere çok çeşitli yasal hizmetler sunmaktadırlar. Şirket ayrıca sözleşmeler veya ortaklıklar gibi ticari konularda da hukuki danışmanlık hizmeti sunmaktadır. Bu konularla ilgili diğer sorunların yanı sıra iş veya kişisel yaşamınızla ilgili olabilecek diğer sorunlarınızda da yardımcı olabilirler. [Reddit Sayfam](https://www.reddit.com/user/zehrakaya/) belki ilginizi çekebilir
